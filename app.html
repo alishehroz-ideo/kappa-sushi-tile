@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- The game itself: the client's own page (source/game/index.html: their markup, stylesheets and classic scripts, copied
+     in at build time by vite.gamebull.config.ts, unchanged, with gb/storage-shim.js before them and gb/client-hooks.js after
+     their celebration.js), then the GameBull shell. Loaded by index.html in a frame filling the page (their CSS fits their
+     9:16 .screen to it). -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>かっぱ寿司 おすしタイル</title>
+<link rel="icon" type="image/png" href="./gb/favicon-BOC5K_uS.png">
+<script src="gb/storage-shim.js?v=1"></script>
+<meta name="theme-color" content="#13a9c5"><link rel="stylesheet" href="style.css?v=1"><link rel="stylesheet" href="ocean.css?v=1"><link rel="stylesheet" href="sushi.css?v=1">
+  <script type="module" crossorigin src="./gb/app-fg9eLP-R.js"></script>
+  <link rel="modulepreload" crossorigin href="./gb/nozoom-ClKO6o8n.js">
+  <link rel="stylesheet" crossorigin href="./gb/app-LWO_VR_T.css">
+</head>
+<body class="sushiTheme">
+<main class="screen"><div id="oceanEffects" class="oceanEffects" aria-hidden="true"></div><div class="backgroundGuides" aria-hidden="true"><img src="assets/sushi/Guide2.png" alt=""><img src="assets/sushi/Guide6.png" alt=""></div><section class="game" aria-label="Tile Master"><div class="gameTop"><div id="lives" class="lives" role="status" aria-label="残りライフ 3 / 3">♥ ♥ ♥</div><div class="scoreTitle"><span>スコア</span><b id="score">0</b></div><div class="timeTitle"><span class="timeLabel">◷ 残り時間</span><span id="time">03:00</span></div></div><div class="progress"><div id="progress"></div></div><div class="boardWrap"><div id="board"></div></div><div id="tray" aria-label="手持ちタイル"></div></section><button id="muteButton" class="muteButton" aria-label="音をONにする" aria-pressed="true">🔇</button><section id="homeScreen" class="homeScreen"><div class="homeBrand"><img src="assets/sushi/KappaLogo.png" alt="かっぱ寿司"></div><p class="smallTitle">三枚そろえて、おいしいひととき。</p><h1>おすし<span>タイル</span></h1><div class="stamp">おすし合わせ</div><div class="homeFoods"><span class="foodArt a" style="--sx:66.66666666666667%;--sy:0%"></span><span class="foodArt b" style="--sx:0%;--sy:0%"></span><span class="foodArt c" style="--sx:100%;--sy:0%"></span></div><button id="playButton" class="imageButton">あそぶ</button></section><section id="overlay" class="overlay resultScreen" role="dialog" aria-label="スコア結果" aria-modal="true" hidden><span id="badge" hidden></span><img class="resultBrand" src="assets/sushi/KappaLogo.png" alt="かっぱ寿司"><h2 id="overlayTitle"></h2><p class="thanks">おつかれさまでした</p><p id="overlayText" class="srOnly"></p><div class="totalPanel"><span>合計スコア</span><strong id="resultScore">0</strong></div><section class="scoreBreakdown" aria-label="スコア内容"><div><span id="tilesLabel">消した牌</span><span id="tilesQuantity" class="resultQuantity"></span><strong id="tilePoints"></strong></div><div><span id="clearedLabel">ステージクリア</span><span id="clearedQuantity" class="resultQuantity"></span><strong id="clearPoints"></strong></div><div><span id="lostLabel">ライフ消滅</span><span id="lostQuantity" class="resultQuantity"></span><strong id="lifePenalty"></strong></div></section><button id="primary" class="primary" aria-label="スコア登録">スコア登録</button><p id="registerStatus" role="status"></p></section></main><script src="data.js?v=1"></script><script src="engine.js?v=1"></script><script src="boards.js?v=1"></script><script src="board-picker.js?v=1"></script><script src="ocean-crops.js?v=1"></script><script src="scoring.js?v=1"></script><script src="app.js?v=1"></script><script src="design.js?v=1"></script><script src="effects.js?v=1"></script><script src="audio.js?v=1"></script><script src="celebration.js?v=1"></script><script src="gb/client-hooks.js?v=1"></script>
+<div id="gb-root"></div>
+</body>
+</html>
